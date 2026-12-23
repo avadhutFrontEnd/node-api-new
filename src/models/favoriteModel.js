@@ -35,7 +35,7 @@ class Favorite {
     );
     return rows[0];
   }
-
+  
   static async delete(id, userId) {
     const [result] = await db.query(
       "DELETE FROM favorite_cities WHERE id = ? AND user_id = ?",
